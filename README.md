@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-Full-stack developer and co-founder of Iano, a software studio building production systems, restaurant POS, ERP, and delivery logistics platforms. TypeScript throughout: NestJS, Next.js, PostgreSQL, React Native. Currently completing my BBIT at Strathmore University.
+Full-stack engineer, co-founder of Iano. Offline-first POS, delivery and ERP for small businesses. TypeScript · Next.js
 
 🔭 &nbsp;I'm currently working on **Iano projects (Esto, MERX, Amana) and finishing up my portfolio case studies at seifeldinali.com**  
 🌱 &nbsp;I'm currently learning **BBIT at Strathmore University (graduating August 2026)**  
