@@ -13,7 +13,7 @@
 Full-stack engineer, co-founder of Iano. Offline-first POS, delivery and ERP for small businesses. TypeScript · Next.js
 
 🔭 &nbsp;I'm currently working on **Iano projects (Esto, MERX, Amana) and finishing up my portfolio case studies at seifeldinali.com**  
-🌱 &nbsp;I'm currently learning **BBIT at Strathmore University (graduating August 2026)**  
+🌱 &nbsp;BBIT Graduate from Strathmore University  
 💬 &nbsp;Ask me about **TypeScript, Next.js/NestJS, offline-first sync architectures, or multi-tenant SaaS design.**  
 ⚡ &nbsp;Fun fact: **I build AI-first, with Claude Code as a core part of my dev workflow.**
 
