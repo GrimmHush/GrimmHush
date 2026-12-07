@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=900&height=44&lines=Full-stack%20engineer%20building%20offline-first%2C%20multi-tenant%20systems;Co-founder%20%40%20Iano%20%E2%80%94%20Nairobi%2C%20Kenya" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=900&height=44&lines=Full-stack%20engineer%20building%20offline-first%2C%20multi-tenant%20systems;Co-founder%20%40%20Iano%20%E2%80%94%20Sukabumi%2C%20Indonesia" alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
