@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=900&height=44&lines=Full-stack%20engineer%20building%20offline-first%2C%20multi-tenant%20systems;Co-founder%20%40%20Iano%20%C2%B7%20Sukabumi%2C%20Indonesia" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=900&height=44&lines=Full-stack%20engineer%20building%20offline-first%2C%20multi-tenant%20systems;Solo%20developer%20%C2%B7%20Sukabumi%2C%20Indonesia" alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
 
-Full-stack engineer, co-founder of Iano. Offline-first POS, delivery and ERP for small businesses. TypeScript · Next.js
+Full-stack engineer, working solo. Websites, apps, offline-first POS, delivery and ERP for small businesses. TypeScript · Next.js
 
-🔭 &nbsp;I'm currently building **Iano's products: Esto, Amana and MERX.** Case studies at **[seifeldinali.com](https://seifeldinali.com)**  
+🔭 &nbsp;As a freelancer for Iano, I built **Esto, Amana and MERX.** Case studies at **[seifeldinali.com](https://seifeldinali.com)**  
 🌱 &nbsp;BBIT Graduate from Strathmore University  
 💬 &nbsp;Ask me about **TypeScript, Next.js/NestJS, offline-first sync architectures, or multi-tenant SaaS design.**  
 ⚡ &nbsp;Fun fact: **I build AI-first, with Claude Code as a core part of my dev workflow.**
@@ -21,7 +21,7 @@ Full-stack engineer, co-founder of Iano. Offline-first POS, delivery and ERP for
 
 | Project | What it is | In production |
 |---|---|---|
-| **[Esto](https://seifeldinali.com/work/esto)** | Multi-tenant restaurant POS, inventory and digital menu, with a native Android client. Offline-first: keeps taking orders when the WiFi drops. | 15+ restaurants |
+| **[Esto](https://seifeldinali.com/work/esto)** | Multi-tenant restaurant POS, inventory and digital menu, with a native Android client. Offline-first: keeps taking orders when the WiFi drops. | 10+ restaurants |
 | **[Amana](https://seifeldinali.com/work/amana)** | Three-sided delivery platform: REST API, web dashboard and native rider app with live tracking and M-Pesa. | 300+ orders a day |
 | **[MERX](https://seifeldinali.com/work/merx)** | Self-hosted, multi-tenant ERP with pluggable Accounting, Inventory and Supply modules. | Live, 2026 |
 | **[inventory-ledger](https://github.com/GrimmHush/inventory-ledger)** | Public offline-first sync engine: append-only ledger, IndexedDB queue, merge-time conflict resolution. **[Try the live demo →](https://seifeldinali.com/demonstration)** | Open source |
