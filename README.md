@@ -12,7 +12,7 @@
 
 Full-stack engineer, working solo. Websites, apps, offline-first POS, delivery and ERP for small businesses. TypeScript · Next.js
 
-🔭 &nbsp;As a freelancer for Iano, I built **Esto, Amana and MERX.** Case studies at **[seifeldinali.com](https://seifeldinali.com)**  
+🔭 &nbsp;As a freelancer for Iano, I built **Esto, Amana and MERX.** **Raseed Stock** is my own product, owned with a business partner. Case studies at **[seifeldinali.com](https://seifeldinali.com)**  
 🌱 &nbsp;BBIT Graduate from Strathmore University  
 💬 &nbsp;Ask me about **TypeScript, Next.js/NestJS, offline-first sync architectures, or multi-tenant SaaS design.**  
 ⚡ &nbsp;Fun fact: **I build AI-first, with Claude Code as a core part of my dev workflow.**
@@ -24,6 +24,8 @@ Full-stack engineer, working solo. Websites, apps, offline-first POS, delivery a
 | **[Esto](https://seifeldinali.com/work/esto)** | Multi-tenant restaurant POS, inventory and digital menu, with a native Android client. Offline-first: keeps taking orders when the WiFi drops. | 10+ restaurants |
 | **[Amana](https://seifeldinali.com/work/amana)** | Three-sided delivery platform: REST API, web dashboard and native rider app with live tracking and M-Pesa. | 300+ orders a day |
 | **[MERX](https://seifeldinali.com/work/merx)** | Self-hosted, multi-tenant ERP with pluggable Accounting, Inventory and Supply modules. | Live, 2026 |
+| **[Raseed Stock](https://seifeldinali.com/work/raseed-stock)** | Stock control for construction companies and factories, in English and Arabic. Storekeepers record on their phones with no signal, and entries sync later. My own product, with a business partner. | Live, open for trials |
+| **[EGY-KEN Builder](https://seifeldinali.com/work/egy-ken)** | Website for a Nairobi building contractor: its towers drawn to scale, and a quote form that takes drawings. | Live |
 | **[inventory-ledger](https://github.com/GrimmHush/inventory-ledger)** | Public offline-first sync engine: append-only ledger, IndexedDB queue, merge-time conflict resolution. **[Try the live demo →](https://seifeldinali.com/demonstration)** | Open source |
 
 Client code is private, so each case study walks through the architecture and trade-offs instead. inventory-ledger is public so the engineering can be read directly.
